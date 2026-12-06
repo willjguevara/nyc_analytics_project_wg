@@ -35,7 +35,7 @@ cleaned AS (
                 IN ('BROOKLYN', 'KINGS COUNTY', 'BK', 'K')
                 THEN 'Brooklyn'
             WHEN UPPER(TRIM(county))
-                IN ('QUEENS', 'QUEEN', 'QUEENS COUNTY', 'Q', 'QN')
+                IN ('QUEENS', 'QUEEN', 'QUEENS COUNTY', 'Q', 'QN', 'QNS')
                 THEN 'Queens'
             WHEN UPPER(TRIM(county))
                 IN ('STATEN ISLAND', 'RICHMOND COUNTY', 'ST')
