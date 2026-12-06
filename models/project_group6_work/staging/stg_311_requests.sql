@@ -78,7 +78,7 @@ cleaned AS (
             WHEN UPPER(TRIM(borough))
                 IN ('STATEN ISLAND', 'RICHMOND COUNTY', 'ST')
                 THEN 'Staten Island'
-            ELSE borough
+            ELSE 'Unknown'
         END AS borough,
 
         TRIM(CAST(incident_address AS STRING)) AS incident_address,

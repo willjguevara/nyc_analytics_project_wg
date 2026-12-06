@@ -40,7 +40,7 @@ cleaned AS (
             WHEN UPPER(TRIM(county))
                 IN ('STATEN ISLAND', 'RICHMOND COUNTY', 'ST')
                 THEN 'Staten Island'
-            ELSE county
+            ELSE 'Unknown'
         END AS borough,
 
         --amounts
