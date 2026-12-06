@@ -63,22 +63,22 @@ cleaned AS (
 
         -- Standardize borough names
         CASE
-            WHEN UPPER(TRIM(county))
+            WHEN UPPER(TRIM(borough))
                 IN ('MANHATTAN', 'NY')
                 THEN 'Manhattan'
-            WHEN UPPER(TRIM(county))
+            WHEN UPPER(TRIM(borough))
                 IN ('BRONX', 'THE BRONX', 'BX')
                 THEN 'Bronx'
-            WHEN UPPER(TRIM(county))
+            WHEN UPPER(TRIM(borough))
                 IN ('BROOKLYN', 'KINGS COUNTY', 'BK', 'K')
                 THEN 'Brooklyn'
-            WHEN UPPER(TRIM(county))
+            WHEN UPPER(TRIM(borough))
                 IN ('QUEENS', 'QUEEN', 'QUEENS COUNTY', 'Q', 'QN')
                 THEN 'Queens'
-            WHEN UPPER(TRIM(county))
+            WHEN UPPER(TRIM(borough))
                 IN ('STATEN ISLAND', 'RICHMOND COUNTY', 'ST')
                 THEN 'Staten Island'
-            ELSE county
+            ELSE borough
         END AS borough,
 
         TRIM(CAST(incident_address AS STRING)) AS incident_address,
